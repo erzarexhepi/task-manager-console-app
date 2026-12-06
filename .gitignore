@@ -1,0 +1,5 @@
+target/
+out/
+tasks.txt
+.idea/
+*.class
